@@ -1,1 +1,0 @@
-1. [Setup](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Installation:-Setup)
