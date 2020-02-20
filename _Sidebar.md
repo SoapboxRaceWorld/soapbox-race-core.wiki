@@ -1,2 +1,1 @@
-Follow the links in this sidebar to obtain installation instructions.
-All instructions are based on the process of installing the server on an **Ubuntu 18.04** server.
+1. [Setup](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Installation:-Setup)
